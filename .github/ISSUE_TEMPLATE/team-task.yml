@@ -1,0 +1,17 @@
+name: Team task
+description: A task that Direction gives to a task team
+type: Team task
+projects: ["Innova-Physics-UPV/4"]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Task
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+    validations:
+      required: true
